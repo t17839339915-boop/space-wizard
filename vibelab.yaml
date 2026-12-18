@@ -1,0 +1,49 @@
+app:
+  id: "7720604645659492393"
+  name: 空间魔法师
+  slogan: 捏起一颗星，抛进萤火森林，再让自己的房间变成青花瓷。
+  description: |-
+    【PICO Space Program 参赛作品】
+
+    一颗星落下来，试着用指尖捏出另一颗，轻轻抛向溪流。看着星光落地散开，再把手向前一推、收回，熟悉的房间又出现在眼前。这一次，魔法会沿着你的桌沿和墙角生长。
+
+    ## 探索空间
+
+    - 从流萤秘境出发，在玻璃操作栏点选星光潮汐或月汐星岛，听配乐随风景切换。
+    - 左右轻挥再收回，让星雨、流星、雨滴、雪花、花瓣和晶蝶轮流落下。
+    - 在操作栏外捏住指尖，等光团亮起，轻轻向前送出并松手。向前推手再收回，可在眼前的房间和虚拟风景间往返。
+
+    ## 变化空间
+
+    - 选择一种材质，点「扫描并变化」。原地缓慢看向桌面、墙壁和地面约 8 秒，白色光点会沿已扫描的表面连成网。
+    - 一次扫描后，试着给同一张桌子换上果冻、油画、科技朋克、青花瓷或纸雕外观。点「查看原貌」，看看哪里变了。
+    - 朝重建的表面轻抛光团，看看命中处浮出的图案。
+
+    请在安全区域内原地体验。手势和房间扫描需开启对应权限，透明、细小或被遮挡的物体可能无法完整重建。
+  tags:
+    - vibelab_server_vibe_app_tag_media_entertainment
+  category: application
+  icon: assets/icon.jpg
+  landscape: assets/poster.jpg
+  detail_images:
+    - assets/detail-01.jpg
+    - assets/detail-02.jpg
+    - assets/detail-03.jpg
+  videos: []
+version:
+  name: 1.0.0
+  notes: |-
+    - 新增流萤秘境、星光潮汐和月汐星岛三个场景，支持点选切换与场景配乐。
+    - 新增六种降落特效，支持挥手切换、捏合轻抛和触地消散。
+    - 新增房间扫描与五种材质，支持向重建的物体表面施法、切换材质和查看原貌。
+  review_notes: 建议在安全区域原地体验。从「探索空间」进入森林，在星盘启用手势，捏合轻抛。返回首页后进入「变化空间」，允许空间数据访问，点「扫描并变化」，缓慢环顾约 8 秒，再切换材质。海报为创意图，详情图 1、2 来自电脑试玩，图 3 为模拟房间演示。
+build:
+  repo_url: https://github.com/t17839339915-boop/space-wizard
+  repo_visibility: public
+  tech_stack: android_spatial
+  ai_tool: Codex
+  ai_model: GPT-6
+  features:
+    - hand_tracking
+    - mixed_reality
+  teammates: []

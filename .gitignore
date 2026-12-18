@@ -85,3 +85,6 @@ google-services.json
 *.local.properties
 **/keystore.properties
 **/signing.properties
+.vibelab/
+# Vibe Lab submission media, separate from packaged app assets
+/assets/

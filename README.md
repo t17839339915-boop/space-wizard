@@ -26,7 +26,7 @@
 
 ## 构建
 
-此目录为完整 Android Gradle 工程，只有一个应用模块。当前版本为 1.5.9（26），应用包名为 `com.moodwizard.space`。已在 PICO Space Pro 上测试。
+此目录为完整 Android Gradle 工程，只有一个应用模块。Vibe Lab 首发版本为 1.0.0（26），应用包名为 `com.moodwizard.space`。开发版已在 PICO Space Pro 上测试。
 
 | 环境 | 版本 |
 | --- | --- |
